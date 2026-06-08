@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Андрей & Анастасия — 27.06.2026</title>
+  <meta name="description" content="Свадебное приглашение Андрея и Анастасии — 27.06.2026" />
+  <meta property="og:title" content="Андрей & Анастасия" />
+  <meta property="og:description" content="Приглашение на свадьбу • 27.06.2026" />
+  <meta property="og:image" content="images/og.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="topbar">
+    <a href="#home" class="brand">A<span>&</span>A</a>
+    <button class="menu-btn" type="button" aria-label="Открыть меню"><span></span><span></span></button>
+    <nav class="mobile-menu">
+      <a href="#story">История</a>
+      <a href="#date">Дата</a>
+      <a href="#program">Программа</a>
+      <a href="#gallery">Фото</a>
+      <a href="#rsvp">Ответить</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <img class="hero-img" src="images/hero.jpg" alt="Андрей и Анастасия">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">wedding invitation</p>
+        <h1>Андрей <em>и</em> Анастасия</h1>
+        <p class="hero-date">27 • 06 • 2026</p>
+        <a class="hero-btn" href="#story">Открыть приглашение</a>
+      </div>
+    </section>
+
+    <section id="story" class="story section reveal">
+      <p class="mini">Дорогие родные и друзья</p>
+      <h2>Мы приглашаем вас разделить с нами день, который станет началом нашей новой истории.</h2>
+      <p>Будем счастливы видеть вас рядом — с улыбками, теплом и хорошим настроением.</p>
+    </section>
+
+    <section id="date" class="date-card reveal">
+      <div class="date-left">
+        <span>June</span>
+        <strong>27</strong>
+        <span>2026</span>
+      </div>
+      <div class="date-right">
+        <p class="mini">До свадьбы осталось</p>
+        <div class="countdown" id="countdown">
+          <div><b id="days">0</b><small>дней</small></div>
+          <div><b id="hours">0</b><small>часов</small></div>
+          <div><b id="minutes">0</b><small>минут</small></div>
+          <div><b id="seconds">0</b><small>секунд</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="photo-split reveal">
+      <div class="photo-box"><img src="images/gallery-1.jpg" alt="Невеста"></div>
+      <div class="split-text">
+        <p class="mini">mood</p>
+        <h2>Бордовый, молочный, шампань</h2>
+        <p>Элегантный вечерний стиль. Будем рады, если в образах гостей появятся спокойные благородные оттенки.</p>
+      </div>
+    </section>
+
+    <section id="program" class="program section reveal">
+      <p class="mini">программа дня</p>
+      <h2>План вечера</h2>
+      <div class="timeline">
+        <article><time>16:00</time><span></span><p>Сбор гостей и церемония</p></article>
+        <article><time>18:00</time><span></span><p>Праздничный ужин</p></article>
+        <article><time>20:00</time><span></span><p>Первый танец</p></article>
+        <article><time>22:00</time><span></span><p>Торт и продолжение вечера</p></article>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery reveal">
+      <img src="images/gallery-2.jpg" alt="Платье">
+      <img src="images/gallery-3.jpg" alt="Пара">
+      <img src="images/gallery-1.jpg" alt="Свадебный стиль">
+    </section>
+
+    <section class="location section reveal">
+      <p class="mini">место проведения</p>
+      <h2>Адрес можно заменить</h2>
+      <p>Ресторан / банкетный зал<br>г. Москва</p>
+      <a class="outline-btn" href="https://yandex.ru/maps/" target="_blank">Открыть карту</a>
+    </section>
+
+    <section id="rsvp" class="rsvp reveal">
+      <p class="mini">подтверждение</p>
+      <h2>Будете ли вы с нами?</h2>
+      <p>Пожалуйста, подтвердите присутствие до 01.06.2026</p>
+      <div class="actions">
+        <a href="https://t.me/" target="_blank">Буду с радостью</a>
+        <a href="https://wa.me/" target="_blank">Написать</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>С любовью, Андрей и Анастасия</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
